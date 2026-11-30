@@ -1,0 +1,23 @@
+# PuckBot settings. Copy to config.yaml and fill in your server's IDs.
+# (Discord: Settings → Advanced → Developer Mode, then right-click a channel/role/server → Copy ID.)
+
+channel_id: 123456789012345678         # channel for alerts, game-day headers and live cards
+manager_role_id: 123456789012345678    # role allowed to /add and /remove teams (owner and admins always can)
+guild_id: 123456789012345678           # your server; only needed for backfill_follows.py
+
+# The game-day header posts each morning at this hour for games on that local date.
+# Any IANA time zone name: America/New_York, America/Chicago, America/Denver, America/Los_Angeles, Europe/Stockholm...
+timezone: America/New_York
+autopost_hour: 6
+
+# Optional: fan art drawn over a team's colour wash on headers and goal banners.
+# Put a dark-ink drawing on light paper at assets/art/<ABBR>.jpg (or .png), then list the team here.
+# focus is the point of the drawing kept in view (fractions of width, height); opacity is 0 to 1.
+team_art: {}
+#  BOS:
+#    focus: [0.5, 0.3]
+#    opacity: 0.7
+
+# Optional: replace "GOAL!" on a team's goal banners, one entry per line.
+goal_headlines: {}
+#  BOS: ["BRUINS SCORE!"]

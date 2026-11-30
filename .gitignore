@@ -1,0 +1,22 @@
+# secrets and per-server settings
+.env
+config.yaml
+state.json
+
+# community-only files
+follows.txt
+*-example.png
+assets/art/*
+!assets/art/.gitkeep
+
+# NHL logos are downloaded by fetch_logos.py
+assets/logos/*.png
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

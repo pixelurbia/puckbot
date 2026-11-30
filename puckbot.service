@@ -1,0 +1,26 @@
+[Unit]
+Description=PuckBot — Discord NHL Score Alerts
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=puckbot
+WorkingDirectory=/opt/puckbot
+ExecStart=/opt/puckbot/venv/bin/python bot.py
+Environment=PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Keep the bot contained (handy on a small shared server)
+MemoryMax=250M
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/puckbot/state.json
+
+[Install]
+WantedBy=multi-user.target
