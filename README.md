@@ -66,7 +66,7 @@ PuckBot uploads 32 small team-logo emoji (named `nhl_BOS`, `nhl_FLA` and so on) 
 ### 2. Install
 
 ```bash
-git clone https://github.com/<you>/puckbot.git
+git clone https://github.com/pixelurbia/puckbot.git
 cd puckbot
 python3 -m venv venv
 venv/bin/pip install -r requirements.txt
@@ -114,7 +114,7 @@ In your server, run `/add` with a team or two and you're set.
 
 ### 5. Keep it running (Linux, systemd)
 
-`puckbot.service` runs the bot from `/opt/puckbot` as its own locked-down user, which can only write `state.json`. On a server, do steps 2–4 in `/opt/puckbot` (`sudo git clone https://github.com/<you>/puckbot.git /opt/puckbot`), then:
+`puckbot.service` runs the bot from `/opt/puckbot` as its own locked-down user, which can only write `state.json`. On a server, do steps 2–4 in `/opt/puckbot` (`sudo git clone https://github.com/pixelurbia/puckbot.git /opt/puckbot`), then:
 
 ```bash
 sudo useradd --system --no-create-home --shell /usr/sbin/nologin puckbot
